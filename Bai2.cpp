@@ -66,7 +66,7 @@ int main()
     int choice;
     do
     {
-        cout << "\n===== MENU =====" << endl;
+        cout << "\n===== MENU 2 =====" << endl;
         cout << "1. Them thong tin sinh vien" << endl;
         cout << "2. Tim kiem sinh vien" << endl;
         cout << "3. Thoat" << endl;
